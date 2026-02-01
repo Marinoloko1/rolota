@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video y Efectos de Luz</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-overlay" id="backgroundOverlay"></div>
+    <div class="particles-container" id="particlesContainer"></div>
+    
+    <div class="container">
+        <div class="video-wrapper">
+            <div class="video-frame">
+                <div class="video-container">
+                    <video id="mainVideo" autoplay loop playsinline>
+                        <source src="Fvck love.mp4" type="video/mp4">
+                        Tu navegador no soporta videos HTML5.
+                    </video>
+                    <div class="video-overlay"></div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="title-container">
+            <h1 id="videoTitle" class="neon-title">COMO TU</h1>
+        </div>
+        
+        <div class="content">
+            <div class="svg-container">
+                <svg id="textSVG" viewBox="0 0 900 300" preserveAspectRatio="xMidYMid meet">
+                    <path id="textPath" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            
+            <div>
+                <div class="color-box-wrapper">
+                    <div class="color-box" id="colorBox"></div>
+                </div>
+                <p id="colorText"></p>
+            </div>
+        </div>
+        
+        <canvas id="colorCanvas" style="display: none;"></canvas>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
